@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multimodal grounding beats text alone — AI in Engineering Design</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="brand"><span class="accent">AI</span> in Engineering Design</div>
+  <nav><a href="../index.html">Home</a></nav>
+</header>
+
+<div class="container">
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/text-to-cad.html">Text-to-CAD</a> &rsaquo; Multimodal grounding beats text alone</div>
+  <h1>Multimodal grounding beats text alone</h1>
+  <p class="lead">Engineering prompts are too ambiguous without drawings, screenshots, or visual feedback. The school that argues text-to-CAD is really "drawing-plus-text-to-CAD" — because that's how engineers actually communicate intent.</p>
+
+  <div class="note"><strong>The useful test.</strong> Can the model take a tech drawing, a sketch photo, or a vector DXF plus a short text prompt, and produce a parametric model that matches the drawing's dimensions and constraints? Text alone underspecifies; drawings are the native engineering channel.</div>
+
+  <div class="synth">
+    <h2>The argument</h2>
+    <p>The field found something important: text descriptions of mechanical parts are shockingly lossy. "A bracket with two mounting holes" could be a hundred different geometries. So this school adds the channels engineers actually use — technical drawings, vector sketches, raster screenshots, or visual feedback — as primary conditioning. The <a href="https://arxiv.org/abs/2411.06206" target="_blank" rel="noopener">Text2CAD via Technical Drawings</a> line (Seoul National) synthesizes drawings as an intermediate representation, arguing reconstruction consistency improves when the model reasons through drawings rather than straight from text.</p>
+
+    <p><a href="https://arxiv.org/abs/2508.18733" target="_blank" rel="noopener">Drawing2CAD</a> goes further: vector drawings (not rasterized images) align better with industrial drawing workflows and let the model learn over the constraint structure engineers already encode. <a href="https://arxiv.org/abs/2409.17457" target="_blank" rel="noopener">CadVLM</a> (Autodesk Research among authors) closes the sketch loop — VLMs that generate and autocomplete parametric CAD sketches, with human-style constraint placement. <a href="https://arxiv.org/abs/2412.11892" target="_blank" rel="noopener">CAD2Program</a> takes rasterized 2D drawings plus a VLM and produces text descriptions of 3D parametric models — the mirror-image task.</p>
+
+    <p>The counter-position, from the program-first camp, is that multimodal grounding improves fidelity but risks drifting toward image-to-3D pipelines that lose editability. Once the model is conditioning on pixels, the temptation is to predict meshes directly. The multimodal school's reply: the constraint and dimension structure in an engineering drawing <em>is</em> the editability signal, if the model learns to decode to parametric outputs instead of geometry.</p>
+
+    <h2>Further reading</h2>
+    <ul class="reading-list">
+      <li><a href="https://arxiv.org/abs/2411.06206" target="_blank" rel="noopener">Text2CAD: Text to 3D CAD Generation via Technical Drawings</a> <span class="by">— arXiv:2411.06206 · Seoul National University</span><span class="desc">Route text through technical-drawing synthesis to improve CAD reconstruction.</span></li>
+      <li><a href="https://arxiv.org/abs/2508.18733" target="_blank" rel="noopener">Drawing2CAD</a> <span class="by">— arXiv:2508.18733</span><span class="desc">Vector drawings align better with industrial workflows than raster or point-cloud inputs.</span></li>
+      <li><a href="https://arxiv.org/abs/2409.17457" target="_blank" rel="noopener">CadVLM: Bridging Language and Vision in Parametric CAD Sketches</a> <span class="by">— arXiv:2409.17457 · Autodesk Research (co-auth)</span><span class="desc">VLMs generate and autocomplete constrained CAD sketches.</span></li>
+      <li><a href="https://arxiv.org/abs/2412.11892" target="_blank" rel="noopener">From 2D CAD Drawings to 3D Parametric Models</a> <span class="by">— arXiv:2412.11892</span><span class="desc">Rasterized 2D drawings plus VLM decoding produce text descriptions of 3D parametric models.</span></li>
+      <li><a href="https://huggingface.co/papers/2411.04954" target="_blank" rel="noopener">CAD-MLLM</a> <span class="by">— arXiv:2411.04954</span><span class="desc">Multimodal model conditions CAD generation on text, image, point cloud, or mixtures (also cited by the neural school).</span></li>
+    </ul>
+
+    <h2>Voices</h2>
+    <ul class="reading-list">
+      <li><strong>Karl D.D. Willis</strong> <span class="by">— Autodesk Research</span><span class="desc">Realistic CAD ML needs human-authored design sequences, sketch structure, and B-rep-native representations.</span></li>
+      <li><strong>Joseph G. Lambourne</strong> <span class="by">— Autodesk Research</span><span class="desc">Learning directly on solid-model topology and B-rep entities is the right substrate for CAD intelligence.</span></li>
+    </ul>
+  </div>
+</div>
+
+<footer class="site">AI in Engineering Design — a living research map.</footer>
+</body>
+</html>

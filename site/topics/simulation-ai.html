@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulation-AI — AI in Engineering Design</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="brand"><span class="accent">AI</span> in Engineering Design</div>
+  <nav><a href="../index.html">Home</a></nav>
+</header>
+
+<div class="container">
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; Simulation-AI</div>
+  <h1>Simulation-AI</h1>
+  <p class="lead">ML is most valuable when it shortens high-cost simulation loops in structural, fluid, thermal, and EM workflows — rather than replacing physics outright. The split is between black-box surrogates for speed, operator-learning for generalization across boundary conditions, and differentiable/physics-informed approaches that keep equations "inside the loop."</p>
+
+  <div class="note"><strong>What's actually being argued.</strong> Company messaging emphasizes deployment into CAE workflows; academic work emphasizes robustness, geometry handling, and out-of-distribution reliability. The live question is where speed, generalization, and physics fidelity should trade off.</div>
+
+  <div class="cat-grid">
+
+    <a class="cat-card" href="../schools/surrogate-models.html">
+      <h3>Surrogate-model school</h3>
+      <p>Neural Concept, Monolith, Ansys AI+, Altair, SimScale. Fast approximators for expensive FEA/CFD/thermal solves inside existing engineering loops. Brittle outside training distribution, often don't preserve governing physics.</p>
+      <span class="count">3+ voices</span>
+    </a>
+
+    <a class="cat-card" href="../schools/neural-operators.html">
+      <h3>Neural-operator school</h3>
+      <p>FNO, MeshGraphNets, geometry-informed operators. Reusable solvers across meshes, geometries, and conditions — the main academic bridge from scientific ML into engineering CAE.</p>
+      <span class="count">2+ voices</span>
+    </a>
+
+    <a class="cat-card" href="../schools/differentiable-physics.html">
+      <h3>Differentiable-physics school</h3>
+      <p>NVIDIA PhysicsNeMo and adjacent stacks. Not just faster simulation — gradients through the solver so design, control, and optimization become end-to-end learnable.</p>
+      <span class="count">1+ voice</span>
+    </a>
+
+    <a class="cat-card" href="../schools/physics-informed.html">
+      <h3>Physics-informed / hybrid school</h3>
+      <p>PINNs and hybrid solvers. Data efficiency and trust improve when PDE residuals, boundary conditions, or conservation laws constrain the model — but PINNs remain optimization-sensitive.</p>
+      <span class="count">1+ voice</span>
+    </a>
+
+    <a class="cat-card" href="../schools/foundation-model-physics.html">
+      <h3>Foundation-model-for-physics school</h3>
+      <p>BeyondMath, NVIDIA, Luminary Cloud, SimScale. Broad, reusable physics models trained across many geometries and tasks, then adapted. Tension: breadth can dilute certification-grade local fidelity.</p>
+      <span class="count">2+ voices</span>
+    </a>
+
+  </div>
+
+  <p class="small" style="margin-top: 48px;">Source: <a href="../../result-2-research.md">result-2-research.md</a></p>
+</div>
+
+<footer class="site">AI in Engineering Design — a living research map.</footer>
+</body>
+</html>

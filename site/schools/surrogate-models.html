@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surrogate-model school -- AI in Engineering Design</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<header class="site"><div class="brand"><span class="accent">AI</span> in Engineering Design</div><nav><a href="../index.html">Home</a></nav></header>
+<div class="container">
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/simulation-ai.html">Simulation-AI</a> &rsaquo; Surrogate-model school</div>
+  <h1>Surrogate-model school</h1>
+  <p class="lead">Train a fast neural approximator on labeled solver outputs, swap it into the design loop in place of the expensive FEA or CFD solver. Speed 100-10,000x over the solver; brittleness outside training distribution.</p>
+  <div class="synth">
+    <h2>What's at stake</h2>
+    <p>Engineering simulation loops are the main throughput bottleneck in iterative design. A structural FEA solve that runs for hours blocks every trade study downstream, and a CFD evaluation that needs cluster time makes rapid exploration impossible for most teams. Surrogate models -- metamodels, response surfaces, graph nets, neural proxies -- avoid rewriting the physics. They sample a design family, run the expensive solver on those samples, train an input-output approximator, and then drop the approximator into the design loop as a fast evaluator. The attraction is operational, not philosophical: keep the existing workflow, remove the waiting.</p>
+    <p>This school pushes back against the neural-operator school and the physics-informed school. Against the neural-operator school, the reply is that geometry-locked or mesh-locked models are not a fatal flaw when the design space is intentionally narrow; if the team is optimizing variants of one heat exchanger or one blade family, a local surrogate is exactly the right tool. Against the physics-informed school, the surrogate camp argues that out-of-distribution fragility is real but manageable because most engineering loops stay inside a defined design envelope. The job is not to solve arbitrary PDE families. The job is to answer this family's questions much faster than the solver can.</p>
+    <p>The evidence is strongest where the design family is stable and the business case is immediate. Neural Concept, Monolith, and Ansys all sell speedups inside existing CAE workflows, which means the school has crossed from research demo to enterprise product. The unresolved part is not whether local surrogates work. It is how far the valid envelope can stretch before retraining, and how clearly the model can say when it has left that envelope. That is where the school remains contested.</p>
+    <h2>Voices</h2>
+    <div class="comp-list">
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">NC</div>
+          <div class="comp-title"><h3>Neural Concept -- geometric deep learning surrogates</h3><div class="maker">neuralconcept.com</div></div>
+          <div class="comp-tags"><span class="tag accent">product</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Deploys shape-aware surrogate models for CFD and structural analysis in automotive and aerospace workflows. Its pitch is the core surrogate promise: keep engineers inside familiar CAE decisions while replacing expensive solver calls with much faster learned predictions.</p>
+          <div class="comp-links"><a href="https://www.neuralconcept.com/" target="_blank" rel="noopener">Neural Concept</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">MO</div>
+          <div class="comp-title"><h3>Monolith AI -- workflow-first surrogate platform</h3><div class="maker">monolithai.com</div></div>
+          <div class="comp-tags"><span class="tag accent">product</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Positions surrogate modeling as a practical layer over existing simulation and test data, not as a replacement for engineering judgment. The no-code framing matters because it treats surrogate deployment as workflow acceleration rather than as an ML research project.</p>
+          <div class="comp-links"><a href="https://www.monolithai.com/" target="_blank" rel="noopener">Monolith AI</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">AA</div>
+          <div class="comp-title"><h3>Anandkumar et al. -- Neural Operators</h3><div class="maker">Caltech / NVIDIA</div></div>
+          <div class="comp-tags"><span class="tag accent">paper</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Provides the strongest academic critique of fixed surrogates: if the model cannot transfer across geometry, boundary conditions, or meshes, it is a local shortcut rather than a reusable solver. This is the paper the surrogate school has to answer whenever it claims more than narrow design-loop acceleration.</p>
+          <div class="comp-links"><a href="https://arxiv.org/abs/2309.15325" target="_blank" rel="noopener">Neural Operators for Accelerating Scientific Simulations and Design</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">AX</div>
+          <div class="comp-title"><h3>Ansys SimAI -- simulation acceleration</h3><div class="maker">Ansys</div></div>
+          <div class="comp-tags"><span class="tag accent">product</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Embeds AI prediction directly into an established simulation stack, which is exactly how the surrogate school wins enterprise adoption. The product stance is not "replace CAE"; it is "compress CAE iteration time while preserving the rest of the workflow."</p>
+          <div class="comp-links"><a href="https://www.ansys.com/products/simai" target="_blank" rel="noopener">Ansys SimAI</a></div>
+        </div>
+      </div>
+    </div>
+    <h2>Reading list</h2>
+    <ul class="reading-list">
+      <li><a href="https://arxiv.org/abs/2309.15325" target="_blank" rel="noopener">Neural Operators for Accelerating Scientific Simulations and Design</a> <span class="by">-- Azizzadenesheli et al., 2023</span><span class="desc"> Best academic statement of the operator critique and why locality-locked surrogates fail to generalize cleanly.</span></li>
+      <li><a href="https://amses-journal.springeropen.com/articles/10.1186/s40323-024-00259-1" target="_blank" rel="noopener">Large-scale graph-machine-learning surrogate models for 3D-flowfield prediction in external aerodynamics</a> <span class="by">-- Roznowicz et al., 2024</span><span class="desc"> Industrial-scale graph-ML surrogate result in aerodynamics; strong evidence that the school works in high-value narrow domains.</span></li>
+      <li><a href="https://arxiv.org/abs/2010.08895" target="_blank" rel="noopener">Fourier Neural Operator for Parametric Partial Differential Equations</a> <span class="by">-- Li et al., 2020</span><span class="desc"> Canonical operator baseline that explains why generalization became the academic comparison point.</span></li>
+      <li><a href="https://link.springer.com/article/10.1007/s10915-022-01939-z" target="_blank" rel="noopener">Scientific Machine Learning Through Physics-Informed Neural Networks: Where we are and What's Next</a> <span class="by">-- Cuomo et al., 2022</span><span class="desc"> Useful survey of what physics constraints fix, what they do not fix, and where surrogate shortcuts remain risky.</span></li>
+      <li><a href="https://www.ansys.com/products/simai" target="_blank" rel="noopener">Ansys SimAI | AI for Accelerated Simulation</a> <span class="by">-- Ansys, ongoing</span><span class="desc"> Commercial product page for deploying surrogate-like prediction inside enterprise simulation loops.</span></li>
+      <li><a href="https://www.neuralconcept.com/" target="_blank" rel="noopener">Neural Concept</a> <span class="by">-- Neural Concept, ongoing</span><span class="desc"> Production product page for geometry-aware simulation surrogates in automotive and aerospace workflows.</span></li>
+      <li><a href="https://www.monolithai.com/" target="_blank" rel="noopener">AI Software: Engineering Product Development</a> <span class="by">-- Monolith, ongoing</span><span class="desc"> Workflow-level surrogate platform for teams training on simulation and test data without running an ML lab.</span></li>
+    </ul>
+    <h2>Where it goes next</h2>
+    <p>The near frontier is transfer across part families. Geometry-aware graph models and operator-style encoders are narrowing the gap, but most production deployments still win by staying local and retraining when the family changes too much. A surrogate that handles many blade variants is useful. A surrogate that handles blades, housings, brackets, and ducts with equal reliability is still a research claim.</p>
+    <p>The harder frontier is uncertainty. A fast wrong answer is worse than a slow correct one unless the model can surface confidence, flag extrapolation, and request new solver data. The architecture that makes sense is active: train on legacy solves, use the surrogate for fast exploration, detect high-uncertainty regions, run more expensive simulations there, and expand the valid envelope deliberately. That is the path from acceleration tool to trusted design infrastructure.</p>
+  </div>
+  <p class="small" style="margin-top: 48px;">Parent topic: <a href="../topics/simulation-ai.html">Simulation-AI</a></p>
+</div>
+<footer class="site">AI in Engineering Design -- a living research map.</footer>
+</body>
+</html>

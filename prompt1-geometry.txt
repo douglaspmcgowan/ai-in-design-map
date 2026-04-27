@@ -1,0 +1,51 @@
+Deep landscape scan for three cards of an AI-in-engineering-design field map. Target audience: UC Berkeley design-research PhD student (Douglas McGowan) with ASME IDETC 2026 paper on tacit DFM from manufacturing-forum discourse. Site pattern = topic → school → voice, same shape as his existing `ai-schools-of-thought-explorer` repo.
+
+Three topic cards to populate:
+
+### Card 1 — Text-to-CAD
+Natural-language / prompt / code → parametric CAD. Focus on engineering CAD (mechanical parts, assemblies), NOT consumer image-to-3D or Gaussian splats.
+
+### Card 2 — Generative & Topology Design
+Topology optimization, lattice/implicit gen-design, shape grammars, LLM-driven generative design for engineering products.
+
+### Card 3 — CAD Kernels & Formats as AI Substrate
+OCCT (Open Cascade), Parasolid, ACIS, STEP, USD, glTF, BRepGraph. How geometry kernels & formats are being refactored / re-exposed to be AI-accessible.
+
+For EACH of the three topics, return:
+
+1. One-paragraph topic summary (~60 words): what the topic is, why it matters, what's at stake right now.
+
+2. 3–5 named "schools" / live debates — a school is a position with 3+ independent voices advocating it. Name by the thesis, not by a person. For each: 1-paragraph description + the counter-position. Example shape (NOT content): "neural-only text-to-CAD" vs "neural + classical-kernel" vs "spec-driven / LLM-as-planner."
+
+3. 10–15 key players/companies/open-source projects per topic, with:
+   - Name + URL
+   - One-line position
+   - Which school they sit in
+
+4. 10–15 key academic papers/preprints (2024–2026 preferred) per topic:
+   - Title, arXiv ID or DOI, authors' primary affiliation
+   - One-line thesis
+   - Venue (SIGGRAPH, ICLR, NeurIPS, CVPR, 3DV, CAD'XX, IDETC)
+
+5. Benchmarks / datasets where they exist (DeepCAD, Fusion360 Gallery, ABC, SketchGraphs, CAD-Recode, VoMP, etc.) — name, URL, task.
+
+6. 5–10 "voices" — named individuals (people with consistent public positions), with their primary platform (Substack, blog, Twitter/X) and a one-line take.
+
+Scope boundaries — do NOT include:
+- Simulation-AI (surrogates, differentiable physics, PINNs)
+- Manufacturing-knowledge extraction / tacit DFM (user's own work — separate card)
+- Design theory / HCI-in-design (separate card)
+- Pure consumer image-to-3D, video gen, NeRF/Gaussian splat research
+- VC industry maps (separate card)
+
+Discipline rules:
+- Every claim must have a URL you actually fetched. No extrapolation from names.
+- When you don't know, say "unknown" — don't guess.
+- Name companies/papers by their canonical name (check their own site for the preferred casing).
+- Include DOI or arXiv ID for papers, not just titles.
+
+Output format: Markdown with H2 per topic, H3 per section (Summary / Schools / Players / Papers / Benchmarks / Voices). Tables OK for players/papers. Aim for ~3500–5000 words total across the three topics — depth over breadth.
+
+Write the final output to a file at: `C:/Users/dougl/My Drive (douglaspmcgowan@gmail.com)/UC Berkeley/Research/Claude Research Folder/ai-in-design-map/result-1-geometry.md`
+
+Time budget: ~45 minutes of investigation. If you hit dead ends on a sub-area, flag it and move on.

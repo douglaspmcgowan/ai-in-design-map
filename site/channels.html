@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Channels of Updating — AI in Engineering Design</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="brand"><span class="accent">AI</span> in Engineering Design</div>
+  <nav><a href="index.html">Home</a></nav>
+</header>
+
+<div class="container">
+  <div class="crumb"><a href="index.html">Home</a> &rsaquo; Channels of Updating</div>
+  <h1>Channels of Updating</h1>
+  <p class="lead">A curated, high-signal source directory for monitoring AI-in-engineering-design. Six channel types plus a forums section for tacit DFM signal, prioritized by signal density within each.</p>
+
+  <div class="note"><strong>Read this as a monitoring stack, not a reading list.</strong> Priority goes to sources that change your map of the field: operator commentary, kernel/toolchain updates, conference programs, and thesis essays that explain why capital and product strategy are moving. For a tacit-DFM agenda, over-weight sources that expose workflow friction, manufacturing constraints, geometry tooling, and practitioner edge cases.</div>
+
+  <div class="synth">
+    <h2>A. Practitioner / Founder Commentary</h2>
+    <ul class="reading-list">
+      <li><a href="https://zoo.dev/blog" target="_blank" rel="noopener">Jessie Frazelle / Zoo Blog</a> <span class="by">— rolling · ★★★</span><span class="desc">AI-native design tooling, geometry APIs, agentic CAD direction.</span></li>
+      <li><a href="https://www.linkedin.com/in/bradleyrothenberg/" target="_blank" rel="noopener">Bradley Rothenberg</a> <span class="by">— LinkedIn · ★★★</span><span class="desc">Computational-design worldview from nTop's founder.</span></li>
+      <li><a href="https://www.linkedin.com/in/edwardmehr/" target="_blank" rel="noopener">Edward Mehr</a> <span class="by">— LinkedIn · ★★★</span><span class="desc">Factory automation and design-to-production from Machina Labs.</span></li>
+      <li><a href="https://www.hadrian.co/press" target="_blank" rel="noopener">Chris Power</a> <span class="by">— Hadrian press / podcasts · ★★★</span><span class="desc">Reindustrialization and software-defined manufacturing arguments.</span></li>
+      <li><a href="https://www.physicsx.ai/blog" target="_blank" rel="noopener">Nico Haag / PhysicsX</a> <span class="by">— company blog · ★★★</span><span class="desc">Physics-informed AI and engineering intelligence commentary.</span></li>
+      <li><a href="https://www.opencascade.com/blog/" target="_blank" rel="noopener">Dmitrii Pasukhin / Open Cascade</a> <span class="by">— company blog · ★★★</span><span class="desc">Geometry-kernel and CAD infrastructure updates with downstream implications.</span></li>
+      <li><a href="https://www.algomancer.co/" target="_blank" rel="noopener">Adam Hibble / Algomancer</a> <span class="by">— personal site · ★★</span><span class="desc">Applied computational design and generative workflow thinking.</span></li>
+      <li><a href="https://www.toffeex.com/blog" target="_blank" rel="noopener">Thomas Rees / ToffeeX</a> <span class="by">— company blog · ★★</span><span class="desc">Engineering optimization and simulation-led design adoption.</span></li>
+      <li><a href="https://danielegrattarola.github.io/posts/" target="_blank" rel="noopener">Daniele Grattarola</a> <span class="by">— personal blog · ★★</span><span class="desc">Geometric deep learning applied to graphs/geometry relevant to CAD ML.</span></li>
+      <li><a href="https://www.linkedin.com/in/carlbass/" target="_blank" rel="noopener">Carl Bass</a> <span class="by">— LinkedIn · ★★</span><span class="desc">Veteran CAD/operator view on design-tool shifts and manufacturing software.</span></li>
+    </ul>
+
+    <h2>B. Academic Research Drops</h2>
+    <p class="synth">Eight sub-channels frame the active engineering-design-AI research landscape. Each names the venues and labs producing output today; the rolling arXiv feeds at the bottom are for unfiltered scanning when a sub-channel isn't enough.</p>
+
+    <p class="section-label">Generative geometry for CAD</p>
+    <p class="synth">Models that synthesize CAD-native artifacts — parametric sketch-and-extrude programs, B-Rep solids, CadQuery / OpenSCAD code — from text, sketches, or partial geometry. Distinct from free-form mesh / SDF generation. Lead labs: <a href="https://cdfg.csail.mit.edu/" target="_blank" rel="noopener">MIT CSAIL CDFG</a> (Matusik), <a href="https://www.research.autodesk.com/research-areas/science/ai-lab/" target="_blank" rel="noopener">Autodesk AI Research</a> (Willis, Lambourne), <a href="https://decode.mit.edu/" target="_blank" rel="noopener">MIT DeCoDE</a> (Ahmed). Anchors: <a href="https://arxiv.org/abs/2409.17106" target="_blank" rel="noopener">Text2CAD</a> (NeurIPS 2024), <a href="https://arxiv.org/abs/2501.19054" target="_blank" rel="noopener">CADFusion</a> (2025), <a href="https://arxiv.org/abs/2505.06507" target="_blank" rel="noopener">Text-to-CadQuery</a> (2025). Venues: NeurIPS, ICLR, IDETC-CIE, <em>Computer-Aided Design</em>.</p>
+
+    <p class="section-label">Generative 3D shape &amp; graphics</p>
+    <p class="synth">Diffusion / autoregressive / latent models for free-form 3D — meshes, point clouds, SDFs, neural fields, Gaussian splats — usually from images or text. The graphics counterpart to generative-CAD; upstream signal for representations that may eventually flow into engineering tools. Lead labs: NVIDIA Toronto AI Lab (Fidler), Stanford Geometric Computing (Guibas), Hao Su's group at UC San Diego. Anchor: <a href="https://github.com/cwchenwang/awesome-3d-diffusion" target="_blank" rel="noopener">awesome-3d-diffusion</a> (curated repo). Venues: SIGGRAPH / SIGGRAPH Asia, CVPR, ICCV, NeurIPS.</p>
+
+    <p class="section-label">Topology optimization &amp; generative structural design</p>
+    <p class="synth">Data-driven and generative approaches to structural layout — GAN/diffusion-based TO, RL for design exploration, lattice / metamaterial inverse design, performance-conditioned latent samplers. Lead labs: <a href="https://decode.mit.edu/" target="_blank" rel="noopener">MIT DeCoDE</a> (Ahmed), CMU Visual Design and Engineering Lab (Kara), Wei Chen at Maryland. Anchors: <a href="https://arxiv.org/abs/2502.13174" target="_blank" rel="noopener">GenTO</a> (2025), <a href="https://arxiv.org/abs/2302.02913" target="_blank" rel="noopener">Beyond Statistical Similarity</a> (CAD 2024). Venues: <em>Structural and Multidisciplinary Optimization</em>, <em>Computer-Aided Design</em>, <em>Journal of Mechanical Design</em>, IDETC.</p>
+
+    <p class="section-label">Physics-aware surrogates &amp; neural operators</p>
+    <p class="synth">Learned solvers and surrogates that replace or accelerate FEA / CFD / multiphysics inside the design loop. PINNs, Fourier and Geo neural operators, GNN simulators, transformer-graph hybrids over CAD geometry. Lead labs: Karniadakis at Brown (CRUNCH), Anandkumar at Caltech / NVIDIA, Kara at CMU. Anchors: <a href="https://arxiv.org/abs/2309.15325" target="_blank" rel="noopener">Neural Operators for Scientific Simulations</a>, <a href="https://amses-journal.springeropen.com/articles/10.1186/s40323-024-00259-1" target="_blank" rel="noopener">Graph-ML surrogates for 3D flowfield prediction</a> (AMSES 2024). Venues: NeurIPS, ICML, ICLR, <em>Journal of Computational Physics</em>, <em>CMAME</em>, <em>Nature Machine Intelligence</em>.</p>
+
+    <p class="section-label">AI for design-for-manufacturing (DfM / DfAM)</p>
+    <p class="synth">Models bridging geometry to <em>manufacturability</em> — feasibility, process choice, cost, tolerances, build-orientation, lattice infill, support generation. The narrowest cluster and the closest to practice. Lead labs: <a href="https://cdfg.csail.mit.edu/" target="_blank" rel="noopener">MIT CDFG</a> (Matusik), Virginia Tech DREAMS Lab (Williams), Colosimo at Politecnico di Milano. Anchors: <a href="https://link.springer.com/article/10.1007/s10845-023-02134-z" target="_blank" rel="noopener">Learning manufacturing capabilities of machining</a> (J. Intell. Manuf. 2024), <a href="https://link.springer.com/article/10.1007/s00170-025-15273-9" target="_blank" rel="noopener">ML in DfAM state-of-the-art</a> (IJAMT 2025). Venues: <em>Journal of Manufacturing Systems</em>, <em>Journal of Intelligent Manufacturing</em>, <em>CIRP Annals</em>, <em>Additive Manufacturing</em>, ASME JMD, IDETC DFMLC.</p>
+
+    <p class="section-label">Human-AI co-design &amp; design cognition</p>
+    <p class="synth">Empirical and HCI work on how engineers actually use AI — ideation with LLMs, trust calibration, prompting strategies, multi-agent design teams, neuroimaging of designer behavior. Lead labs: <a href="https://codesign.berkeley.edu/" target="_blank" rel="noopener">UC Berkeley Co-Design Lab</a> (Goucher-Lambert), <a href="https://engineering.cmu.edu/human-ai-design/" target="_blank" rel="noopener">CMU Human+AI Design Initiative</a> (Cagan, McComb), <a href="http://ideation.mit.edu/" target="_blank" rel="noopener">MIT Ideation Lab</a> (Yang). Anchor: <a href="https://asmedigitalcollection.asme.org/IDETC-CIE/proceedings-abstract/IDETC-CIE2025/89244/V004T06A040/1225926" target="_blank" rel="noopener">Human-Gen AI Co-Design: Trust Calibration</a> (IDETC 2025). Venues: ACM CHI, ACM DIS, <em>Design Studies</em>, <em>Design Science</em>, AI EDAM, IDETC DTM.</p>
+
+    <p class="section-label">Design knowledge representation &amp; reasoning</p>
+    <p class="synth">Structured representations of engineering knowledge — ontologies, knowledge graphs, function-behavior-structure models, teardown databases, recall datasets — and LLM / agent systems that reason over them. Lead labs: UC Berkeley Co-Design Lab (Goucher-Lambert; teardowns + RECALL-MM), Ying Liu at Cardiff, Siddharth and Luo at SUTD / HKUST (TechNet). Anchor: <a href="https://arxiv.org/abs/2411.09601" target="_blank" rel="noopener">Accelerating Knowledge Graph and Ontology Engineering with LLMs</a> (2024). Venues: AI EDAM, <em>Journal of Mechanical Design</em>, <em>Advanced Engineering Informatics</em>, <em>Design Studies</em>, IDETC CIE.</p>
+
+    <p class="section-label">Inverse design for materials &amp; functional composites</p>
+    <p class="synth">Generative models targeting material composition or microstructure conditioned on properties — polymers, alloys, architected / bioinspired composites, mechanical metamaterials. The design variable is <em>material</em>, not macro-geometry. Lead labs: Buehler at MIT LAMM (bioinspired materiomics), Ramprasad at Georgia Tech (POLYT5), Grace Gu at UC Berkeley (architected composites). Anchors: <a href="https://arxiv.org/abs/2508.02956" target="_blank" rel="noopener">Autonomous Inorganic Materials Discovery</a> (2025), <a href="https://www.cell.com/matter/fulltext/S2590-2385(24)00242-X" target="_blank" rel="noopener">Has generative AI solved inverse materials design?</a> (Matter 2024). Venues: <em>Nature</em> / <em>Nature Materials</em>, <em>Matter</em>, <em>npj Computational Materials</em>, <em>Advanced Materials</em>, NeurIPS AI4Science.</p>
+
+    <div class="note"><strong>Whitespace.</strong> The clearest gap — and where Doug's thesis lives — is between <em>Generative geometry for CAD</em> and <em>AI for DfM</em>: tacit DFM extraction. Generative-CAD work optimizes geometric fidelity on datasets that contain no manufacturing trace; DfM work mostly predicts manufacturability after the fact rather than steering generation. Almost nothing models the <em>unwritten</em> DfM rules that senior machinists or AM technologists apply.</div>
+
+    <p class="section-label">Feeds (rolling, unfiltered)</p>
+    <ul class="reading-list">
+      <li><a href="https://arxiv.org/list/cs.GR/recent" target="_blank" rel="noopener">arXiv cs.GR</a> <span class="by">— rolling · ★★★</span><span class="desc">Geometry and graphics papers; core CAD/representation signal.</span></li>
+      <li><a href="https://arxiv.org/list/cs.CV/recent" target="_blank" rel="noopener">arXiv cs.CV</a> <span class="by">— rolling · ★★★</span><span class="desc">Vision papers relevant to defect inspection, 3D perception, reconstruction.</span></li>
+      <li><a href="https://huggingface.co/papers" target="_blank" rel="noopener">Hugging Face Papers</a> <span class="by">— daily · ★★★</span><span class="desc">Early-warning scan of notable AI papers.</span></li>
+      <li><a href="https://kesen.realtimerendering.com/" target="_blank" rel="noopener">Kesen Huang SIGGRAPH List</a> <span class="by">— rolling · ★★★</span><span class="desc">Exceptionally high-signal graphics/rendering paper curation.</span></li>
+      <li><a href="https://github.com/mlightcad/awesome-cad" target="_blank" rel="noopener">mlightcad / Awesome-CAD</a> <span class="by">— rolling · ★★★</span><span class="desc">Living index of CAD, geometry, and design-related repos/papers.</span></li>
+      <li><a href="https://arxiv.org/list/cs.LG/recent" target="_blank" rel="noopener">arXiv cs.LG</a> <span class="by">— rolling · ★★</span><span class="desc">General ML; useful with saved filters.</span></li>
+      <li><a href="https://arxiv.org/list/cs.CE/recent" target="_blank" rel="noopener">arXiv cs.CE</a> <span class="by">— rolling · ★★</span><span class="desc">Computational engineering; lower volume, relevant.</span></li>
+      <li><a href="https://www.alphaxiv.org/" target="_blank" rel="noopener">alphaXiv</a> <span class="by">— rolling · ★★</span><span class="desc">Better browsing around fresh papers and related work.</span></li>
+      <li><a href="https://paperswithcode.com/" target="_blank" rel="noopener">Papers with Code</a> <span class="by">— rolling · ★★</span><span class="desc">Fast way to spot implementation-linked papers.</span></li>
+    </ul>
+
+    <h2>C. Open-Source Tooling / Kernel Updates</h2>
+    <ul class="reading-list">
+      <li><a href="https://github.com/KittyCAD" target="_blank" rel="noopener">KittyCAD / Zoo GitHub</a> <span class="by">— rolling · ★★★</span><span class="desc">API-first CAD tooling, releases, issues, agent-ready geometry stack.</span></li>
+      <li><a href="https://github.com/Open-Cascade-SAS" target="_blank" rel="noopener">Open Cascade</a> <span class="by">— rolling · ★★★</span><span class="desc">Kernel and modeling infrastructure updates.</span></li>
+      <li><a href="https://github.com/AutodeskAILab" target="_blank" rel="noopener">Autodesk Research</a> <span class="by">— rolling · ★★★</span><span class="desc">Research-to-tooling bridge for design AI and geometry ML.</span></li>
+      <li><a href="https://github.com/NVIDIA-Omniverse" target="_blank" rel="noopener">NVIDIA Omniverse</a> <span class="by">— rolling · ★★★</span><span class="desc">Simulation / digital-twin ecosystem and industrial 3D plumbing.</span></li>
+      <li><a href="https://github.com/gumyr/build123d" target="_blank" rel="noopener">build123d</a> <span class="by">— rolling · ★★★</span><span class="desc">Pythonic parametric CAD with active issue/release signal.</span></li>
+      <li><a href="https://github.com/CadQuery/cadquery" target="_blank" rel="noopener">CadQuery</a> <span class="by">— rolling · ★★★</span><span class="desc">Mature scriptable CAD ecosystem and community patterns.</span></li>
+      <li><a href="https://github.com/OpenOrion/" target="_blank" rel="noopener">OpenOrion</a> <span class="by">— rolling · ★★</span><span class="desc">Emerging open geometry / CAD infrastructure.</span></li>
+      <li><a href="https://github.com/FreeCAD/FreeCAD" target="_blank" rel="noopener">FreeCAD</a> <span class="by">— rolling · ★★</span><span class="desc">Broad OSS CAD ecosystem with plugins, issues, and user pain points.</span></li>
+      <li><a href="https://github.com/PixarAnimationStudios/OpenUSD" target="_blank" rel="noopener">OpenUSD</a> <span class="by">— rolling · ★★</span><span class="desc">Interop and scene-description standard, increasingly relevant to industrial 3D.</span></li>
+    </ul>
+
+    <h2>D. Conferences &amp; Symposiums</h2>
+    <ul class="reading-list">
+      <li><a href="https://www.cdfam.com/" target="_blank" rel="noopener">CDFAM</a> <span class="by">— ★★★</span><span class="desc">Densest signal on computational design, AM, and engineering software.</span></li>
+      <li><a href="https://www.ntop.com/summit/" target="_blank" rel="noopener">nTop Summit</a> <span class="by">— ★★★</span><span class="desc">Product + practitioner signal on computational engineering workflows.</span></li>
+      <li><a href="https://event.asme.org/IDETC-CIE" target="_blank" rel="noopener">ASME IDETC/CIE</a> <span class="by">— ★★★</span><span class="desc">Core venue for design theory, DFM, computational design, engineering systems. IDETC 2026: Aug 23–26, Houston.</span></li>
+      <li><a href="https://sites.google.com/view/dcc26/" target="_blank" rel="noopener">DCC 2026 — Design Computing &amp; Cognition</a> <span class="by">— Jul 8–10, 2026, Mines Paris PSL · ★★★</span><span class="desc">Biennial; chaired by John Gero; Springer-published. Core venue for AI-in-design theory.</span></li>
+      <li><a href="https://chi2026.acm.org/" target="_blank" rel="noopener">ACM CHI 2026</a> <span class="by">— Apr 13–17, 2026, Barcelona · ★★</span><span class="desc">Empirical HCI on co-design with LLMs, trust calibration, prompting strategies for designers.</span></li>
+      <li><a href="https://uist.acm.org/2026/" target="_blank" rel="noopener">ACM UIST 2026</a> <span class="by">— Nov 2–5, 2026, Detroit · ★★</span><span class="desc">User Interface Software &amp; Technology — generative-AI-for-design demos and human-AI workflow research.</span></li>
+      <li><a href="https://iced.designsociety.org/" target="_blank" rel="noopener">ICED — Design Society</a> <span class="by">— biennial · ★★</span><span class="desc">ICED25 was Aug 2025 in Dallas; ICED27 expected 2027. Engineering-design methodology + AI papers.</span></li>
+      <li><a href="https://s2026.siggraph.org/" target="_blank" rel="noopener">SIGGRAPH</a> <span class="by">— ★★★</span><span class="desc">Graphics/geometry frontier; upstream signal for representation.</span></li>
+      <li><a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR</a> <span class="by">— ★★</span><span class="desc">3D vision, reconstruction, inspection, robotics-perception spillover.</span></li>
+      <li><a href="https://3dvconf.github.io/" target="_blank" rel="noopener">3DV</a> <span class="by">— ★★</span><span class="desc">High-value for 3D understanding and reconstruction.</span></li>
+      <li><a href="https://iclr.cc/" target="_blank" rel="noopener">ICLR</a> <span class="by">— ★★</span><span class="desc">Methods venue; useful when filtering for geometry/tool-use.</span></li>
+      <li><a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a> <span class="by">— ★★</span><span class="desc">Broad ML; lower precision, important for capability shifts.</span></li>
+      <li><a href="https://formnext.mesago.com/" target="_blank" rel="noopener">Formnext</a> <span class="by">— ★★</span><span class="desc">Industrial AM, vendor movement, production adoption signal.</span></li>
+      <li><a href="https://www.rapid3devent.com/" target="_blank" rel="noopener">RAPID + TCT</a> <span class="by">— ★★</span><span class="desc">Additive workflows and production reality.</span></li>
+      <li><a href="https://develop3dlive.com/" target="_blank" rel="noopener">Develop3D LIVE</a> <span class="by">— ★★</span><span class="desc">Practical engineering-software news and programming.</span></li>
+    </ul>
+
+    <h2>E. VC / Market Thesis Pieces</h2>
+    <ul class="reading-list">
+      <li><a href="https://a16z.com/american-dynamism/" target="_blank" rel="noopener">a16z American Dynamism</a> <span class="by">— rolling · ★★★</span><span class="desc">Cleanest "industrial + defense + logistics + manufacturing" venture worldview.</span></li>
+      <li><a href="https://www.sequoiacap.com/search/?query=AI" target="_blank" rel="noopener">Sequoia</a> <span class="by">— rolling · ★★★</span><span class="desc">Market structure, capex, infra, and AI-economics framing.</span></li>
+      <li><a href="https://www.constructcap.com/insights" target="_blank" rel="noopener">Construct Capital</a> <span class="by">— rolling · ★★★</span><span class="desc">Supply chain, logistics, industrial software, factory tech theses.</span></li>
+      <li><a href="https://stratechery.com/" target="_blank" rel="noopener">Stratechery</a> <span class="by">— weekly · ★★★</span><span class="desc">Strategic lens for distribution, bundling, platform shifts.</span></li>
+      <li><a href="https://eclipse.vc/theses/" target="_blank" rel="noopener">Eclipse</a> <span class="by">— rolling · ★★★</span><span class="desc">Strong industrial-tech lens on physical industries and operations software.</span></li>
+      <li><a href="https://www.contrary.com/research" target="_blank" rel="noopener">Contrary</a> <span class="by">— rolling · ★★</span><span class="desc">Emerging-company mapping and category definitions including vertical AI.</span></li>
+      <li><a href="https://www.luxcapital.com/news/" target="_blank" rel="noopener">Lux Capital</a> <span class="by">— rolling · ★★</span><span class="desc">Deep-tech framing across science, industry, engineering.</span></li>
+      <li><a href="https://www.dcvc.com/blog/" target="_blank" rel="noopener">DCVC</a> <span class="by">— rolling · ★★</span><span class="desc">Deep-tech investor view on industrial AI defensibility.</span></li>
+      <li><a href="https://8vc.com/" target="_blank" rel="noopener">8VC</a> <span class="by">— rolling · ★★</span><span class="desc">Infra/logistics/industrial worldview.</span></li>
+      <li><a href="https://www.theinformation.com/" target="_blank" rel="noopener">The Information</a> <span class="by">— daily · ★★</span><span class="desc">Market intel and deal flow.</span></li>
+    </ul>
+
+    <h2>F. Industry Outlets &amp; Aggregators</h2>
+    <ul class="reading-list">
+      <li><a href="https://www.cdfam.com/" target="_blank" rel="noopener">CDFAM</a> <span class="by">— rolling · ★★★</span><span class="desc">Dense intersection of design, AM, software, and practitioner discourse.</span></li>
+      <li><a href="https://www.drafterinc.com/toolbox" target="_blank" rel="noopener">Drafter Toolbox</a> <span class="by">— rolling · ★★★</span><span class="desc">Practical design-engineering tools and links as a discovery layer.</span></li>
+      <li><a href="https://github.com/mlightcad/awesome-cad" target="_blank" rel="noopener">mlightcad / Awesome-CAD</a> <span class="by">— rolling · ★★★</span><span class="desc">Best single engineering-design OSS/research aggregator in this niche.</span></li>
+      <li><a href="https://github.com/joylarkin/Awesome-AI-Market-Maps" target="_blank" rel="noopener">Awesome AI Market Maps</a> <span class="by">— rolling · ★★</span><span class="desc">Good meta-map of AI landscape categories and company clusters.</span></li>
+      <li><a href="https://develop3d.com/" target="_blank" rel="noopener">Develop3D</a> <span class="by">— rolling · ★★</span><span class="desc">Engineering software and CAE/CAD coverage with less hype than general AI press.</span></li>
+      <li><a href="https://www.engineering.com/" target="_blank" rel="noopener">Engineering.com</a> <span class="by">— rolling · ★★</span><span class="desc">Broad engineering-news stream for adoption tracking.</span></li>
+      <li><a href="https://aecmag.com/" target="_blank" rel="noopener">AEC Magazine</a> <span class="by">— rolling · ★★</span><span class="desc">Spillover source for CAD/BIM/simulation platform shifts.</span></li>
+      <li><a href="https://www.digitalengineering247.com/" target="_blank" rel="noopener">Digital Engineering 24/7</a> <span class="by">— rolling · ★★</span><span class="desc">Practical CAE/CAD/HPC coverage.</span></li>
+    </ul>
+
+    <h2>Forums — Tacit DFM Signal</h2>
+    <ul class="reading-list">
+      <li><a href="https://www.practicalmachinist.com/" target="_blank" rel="noopener">Practical Machinist</a> <span class="by">— rolling · ★★★</span><span class="desc">Real-world machinist constraints, tolerancing pain, fixture logic, process reality.</span></li>
+      <li><a href="https://www.eng-tips.com/" target="_blank" rel="noopener">Eng-Tips</a> <span class="by">— rolling · ★★★</span><span class="desc">Archived practitioner Q&amp;A across CAD, FEA, manufacturing, standards.</span></li>
+      <li><a href="https://dev.opencascade.org/" target="_blank" rel="noopener">Open Cascade Forum</a> <span class="by">— rolling · ★★★</span><span class="desc">Kernel-level issues, interoperability bugs, real geometry pain.</span></li>
+      <li><a href="https://www.reddit.com/r/MechanicalEngineering/" target="_blank" rel="noopener">r/MechanicalEngineering</a> <span class="by">— rolling · ★★</span><span class="desc">Career + workflow pain points; occasional gold on tacit process knowledge.</span></li>
+      <li><a href="https://www.reddit.com/r/cad/" target="_blank" rel="noopener">r/CAD</a> <span class="by">— rolling · ★★</span><span class="desc">Practitioner complaints and tooling edge cases.</span></li>
+      <li><a href="https://www.reddit.com/r/FEA/" target="_blank" rel="noopener">r/FEA</a> <span class="by">— rolling · ★★</span><span class="desc">Simulation workflow friction and novice/expert gap signal.</span></li>
+    </ul>
+
+    <h2>Recommended Monitoring Cadence</h2>
+    <p><strong>Daily</strong> — Hugging Face Papers · arXiv cs.GR (filtered: CAD / geometry / mesh / reconstruction) · Zoo &amp; Open Cascade blogs · Practical Machinist &amp; Eng-Tips skim for recurring DFM pain.</p>
+    <p><strong>Weekly</strong> — Stratechery · Sequoia, a16z American Dynamism, Construct Capital · PhysicsX, nTop Summit, Develop3D · GitHub release/issue digests for KittyCAD, Open Cascade, CadQuery, build123d.</p>
+    <p><strong>Monthly</strong> — re-rank operator voices by actual signal · review conference programs / accepted papers · update the schools map based on who's converging or diverging · archive 3–5 tacit DFM anecdotes from forums into a research memo.</p>
+  </div>
+
+  <p class="small" style="margin-top: 48px;">Source: <a href="../result-3-market-channels.md">result-3-market-channels.md</a></p>
+</div>
+
+<footer class="site">AI in Engineering Design — a living research map.</footer>
+</body>
+</html>

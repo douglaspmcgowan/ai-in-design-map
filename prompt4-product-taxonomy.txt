@@ -1,0 +1,70 @@
+Deep product/tool taxonomy scan for an AI-in-engineering-design field map. Target audience: UC Berkeley design-research PhD student (Douglas McGowan) with ASME IDETC 2026 paper on tacit DFM. This is a DIFFERENT shape from the other three research prompts. Those prompts map the FIELD (topic → school → voices). This prompt maps the MARKET (category → tools/products under it). Pattern is modeled on Douglas's `ai-industry-map` site, which organizes the AI industry as categories of tools with products as second-level entries.
+
+### Goal
+
+Produce a product/tool taxonomy for AI in engineering design. Two levels only:
+- Level 1: category of tool/product (e.g. "Text-to-CAD generators", "Simulation surrogate platforms", "Generative/topology design platforms", "CAD copilots & assistants", "AI-native CAD kernels / geometry infrastructure", "Manufacturing-intelligence platforms", "CAM + DFM AI tools", "PLM / data-layer AI", "Robotics-for-manufacturing AI", "Inspection / metrology AI").
+- Level 2: specific products/tools/companies under each category. Include open-source projects where they occupy the same market position as a product (e.g. CadQuery, build123d, OCCT, Zoo/KittyCAD).
+
+Scope boundary: this is the PRODUCT map, not the field map. Do NOT organize by "school of thought" or research thesis. Organize by what the product DOES for the user. A single company can appear in multiple categories if it ships multiple products.
+
+### Categories to populate
+
+Use these as the starting L1 categories, but add/merge/split as evidence warrants. Flag any you add as ⭐ NEW.
+
+1. **Text-to-CAD / prompt-to-parametric-model generators** — natural language → editable CAD.
+2. **CAD copilots & assistants** — AI features inside existing CAD tools (SolidWorks, Fusion 360, Onshape, NX, Creo) that help the user model, spec, or edit faster. Not standalone generators.
+3. **Generative / topology-design platforms** — optimization-driven geometry creation (lattice, implicit, topology opt).
+4. **Simulation surrogate platforms / AI-CAE** — ML surrogates for FEA/CFD/thermal/EM.
+5. **Differentiable-physics / physics-ML infrastructure** — libraries and platforms, not applications.
+6. **AI-native CAD kernels / geometry infrastructure** — kernels and geometry APIs built to be AI-accessible (Zoo, OCCT-based re-exposures, implicit-first kernels).
+7. **Manufacturing-intelligence platforms** — software that reasons over shop-floor data, DFM rules, supplier knowledge (Hadrian, Machina Labs software layer, Palantir Foundry mfg, Tulip, etc.).
+8. **CAM + DFM AI tools** — AI for toolpath, CAM programming, DFM checks at the part level (CloudNC, Toolpath Labs, ProtoLabs AI DFM quote engines).
+9. **Inspection / metrology / QA AI** — vision and point-cloud AI for inspection.
+10. **Robotics-for-manufacturing AI** — robot-cell intelligence, pick/place, welding, forming (Machina Labs hardware+software, Path Robotics, Bright Machines).
+11. **PLM / data-layer AI & CAD-data extraction** — AI over CAD files, drawings, BOMs, legacy data (CoLab, Duro, Contextual PLMs, drawing-extraction tools).
+12. **Simulation-as-a-service / cloud-CAE with AI** — SimScale AI, Luminary Cloud, Altair, Ansys AI+.
+13. **Design-review / design-intelligence AI** — CoLab-style review copilots, spec analyzers, requirements linters.
+14. **3D / shape foundation models (engineering-oriented)** — not consumer image-to-3D, but engineering-oriented 3D foundation models and shape encoders if any exist as products.
+15. **Generative BOM / supply-chain AI for hardware** — if this is a real category with 3+ products.
+
+### For each category (L1), return:
+
+1. One-paragraph description (~60 words): what this category does, who the user is, how it differs from adjacent categories.
+2. A list of 5–15 products/tools/companies under it, each as a row with:
+   - Name + URL (verified by fetch)
+   - Type: commercial / open-source / research-preview
+   - One-line of what the product specifically does
+   - Pricing/access model if known (free OSS / freemium / enterprise-only / waitlist / unknown)
+   - Notable customers or traction signal if public (e.g. "used by SpaceX", "$50M Series B 2025"), else "unknown"
+   - Year founded or project-started if findable
+3. Adjacent categories: 1 line naming the 2–3 closest categories and how to tell them apart.
+4. "Dead / pivoted / acquired" subsection if applicable — products that were in this category but no longer are. Helps the reader avoid stale references.
+
+### Cross-cutting reference list
+
+After all categories, produce ONE consolidated reference section with four sub-lists, each de-duplicated and alphabetized:
+
+- **Companies** (all commercial entities that appeared anywhere above) — name + URL + primary category.
+- **Open-source projects** — name + URL + GitHub org/repo + primary category.
+- **Research labs** that ship products or demos that appeared above (not pure-academic labs — those are in result-2-research.md).
+- **Key conferences & trade shows** where these products are demoed/launched — name + URL + cadence + which categories dominate there. Overlap with result-3-market-channels.md is OK; this is the product-centric view.
+
+### Discipline rules
+
+- Every URL must be fetched to verify it resolves. Flag dead ones with DEAD.
+- When a field is unknown, write "unknown" — do not guess.
+- Prefer canonical casing from the company's own site.
+- If a product spans multiple categories, list it in the primary one and add a "also appears in: X, Y" note.
+- If a category has fewer than 3 real products, note it as "thin category — may not be a real market yet."
+- Flag anything added beyond the 15 starting categories as ⭐ NEW.
+
+### Output format
+
+Markdown, H2 per category, H3 per sub-section. Tables for product lists are fine and preferred. Aim for ~4000–6000 words total. Quality over volume.
+
+### Write the final output to
+
+`C:/Users/dougl/My Drive (douglaspmcgowan@gmail.com)/UC Berkeley/Research/Claude Research Folder/ai-in-design-map/result-4-product-taxonomy.md`
+
+Time budget: ~45 minutes. Flag and move on when blocked.

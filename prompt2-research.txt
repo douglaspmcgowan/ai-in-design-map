@@ -1,0 +1,48 @@
+Deep landscape scan for three cards of an AI-in-engineering-design field map. Target audience: UC Berkeley design-research PhD student (Douglas McGowan) with ASME IDETC 2026 paper on tacit DFM from manufacturing-forum discourse. Site pattern = topic → school → voice.
+
+Three topic cards to populate:
+
+### Card 1 — Simulation-AI
+ML for physics simulation: FEA/CFD surrogates, differentiable physics, PINNs, graph neural operators, Fourier neural operators. Focus on engineering simulation (structural, fluid, thermal, EM), not scientific ML in general.
+
+### Card 2 — Manufacturing-Knowledge AI
+Extracting, representing, and reasoning over manufacturing knowledge — tacit or explicit. Includes: knowledge graphs of DFM, LLMs trained on manufacturing corpora, discourse mining from forums (user's own work), rule-based DFM, process knowledge in CAM. User's thesis: AI as sensemaker, not generator, for DFM knowledge from unstructured discourse.
+
+### Card 3 — Design Theory + AI
+The academic design-research community studying human-AI collaboration in engineering/product design. Focus: Chris McComb (CMU), Faez Ahmed (MIT), Kosa Goucher-Lambert (UC Berkeley), Scarlett Miller (Penn State), Jonathan Cagan (CMU), Jessica Menold (Penn State). Venues: IDETC, ASME DTM, CHI, Design Studies, DCC, CDFAM.
+
+For EACH of the three topics, return:
+
+1. One-paragraph topic summary (~60 words).
+
+2. 3–5 named "schools" / live debates. A school is a position with 3+ independent voices. Name by thesis, not author. Include counter-position. Example shape: for Simulation-AI: "surrogate-model school" vs "differentiable-physics school" vs "physics-informed NN school."
+
+3. 10–15 key players per topic — for Simulation-AI this is mostly companies (Neural Concept, PhysicsX, BeyondMath, ToffeeX, Luminary Cloud, SimScale AI, Ansys AI+, Altair, Monolith AI, etc.); for Manufacturing-Knowledge and Design Theory, mostly research labs + a few applied-industry players (Hadrian, Machina Labs, Palantir mfg). Name + URL + one-line position + which school.
+
+4. 10–15 key academic papers/preprints (2024–2026 preferred) per topic:
+   - Title, arXiv ID or DOI, primary affiliation
+   - One-line thesis
+   - Venue (ICLR, NeurIPS, SIGGRAPH, IDETC, ASME DTM, Design Studies, CHI, DCC, CAD'XX)
+   For Manufacturing-Knowledge include McGowan & Goucher-Lambert DETC2026-194799 as a voice.
+
+5. Key academic labs / research centers (for Manufacturing-Knowledge and Design Theory especially): CMU DeCoDe Lab, MIT DeCoDe/Ahmed Lab, Berkeley Jacobs + Co-Design Lab, Penn State Miller/Menold, Stanford CDR, TU Delft ID, ETH Zurich pd|z, EPFL. Name + URL + 2-line focus.
+
+6. 5–10 voices — individuals with consistent public positions. Platform + one-line take.
+
+Scope boundaries — do NOT include:
+- Text-to-CAD (separate card)
+- Generative/topology design (separate card)
+- CAD kernels/formats (separate card)
+- VC industry maps (separate card)
+- Pure ML/AI methods papers with no engineering-design application
+
+Discipline rules:
+- Every claim must have a URL you actually fetched. No extrapolation from names.
+- When you don't know, say "unknown."
+- Papers: include DOI or arXiv ID, not just titles.
+
+Output format: Markdown, H2 per topic, H3 per section. Tables for players/papers OK. Aim for ~3500–5000 words total across the three cards.
+
+Write the final output to a file at: `C:/Users/dougl/My Drive (douglaspmcgowan@gmail.com)/UC Berkeley/Research/Claude Research Folder/ai-in-design-map/result-2-research.md`
+
+Time budget: ~45 minutes. Flag dead ends and move on.

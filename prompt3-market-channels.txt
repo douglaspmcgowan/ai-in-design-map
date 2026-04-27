@@ -1,0 +1,58 @@
+Deep landscape scan for two cards of an AI-in-engineering-design field map. Target audience: UC Berkeley design-research PhD student (Douglas McGowan) with ASME IDETC 2026 paper on tacit DFM. Site pattern = topic → school → voice.
+
+Two topic cards to populate:
+
+### Card 1 — Industrial AI Market Thesis
+The VC / investor / operator arguments about what's happening in industrial AI, manufacturing AI, American Dynamism, CAD-as-SaaS disruption. Thesis pieces, not product launches. Key funds: a16z American Dynamism, Sequoia, Construct Capital, Contrary, Founders Fund, Lux Capital, 8VC. Key operators writing publicly: Edward Mehr (Machina Labs), Chris Power (Hadrian), Bradley Rothenberg (nTop), Jessie Frazelle (Zoo), Palmer Luckey, Austin Russell, Matt Ocko (DCVC).
+
+### Card 2 — Channels of Updating (THE MONITORING PLAYBOOK, AS A SITE CARD)
+A curated, high-signal source list for someone monitoring AI-in-engineering-design. Not a raw dump — a prioritized, cadence-aware directory. Douglas's existing playbook classifies sources into 6 channel types: (A) practitioner/founder commentary, (B) academic research drops, (C) open-source tooling/kernel updates, (D) conferences & symposiums, (E) VC/market thesis pieces, (F) industry outlets & aggregators. Use this same 6-channel structure but vet and extend.
+
+For Card 1 (Industrial AI Market Thesis), return:
+
+1. One-paragraph topic summary (~60 words).
+2. 4–6 named schools/thesis positions. Examples of the shape: "manufacturing-is-pre-AWS", "services-as-software", "American Dynamism / re-industrialization", "CAD-is-a-wedge-not-a-product", "simulation-eats-SaaS", "vertical-AI-wins-over-horizontal." Each: 1-para + counter-position.
+3. ~15 key thesis pieces (2024–2026) with: title, URL, author/org, date, 1-line thesis, which school.
+4. ~10 key VC funds / investors with URL + 1-line thesis + representative portfolio companies.
+5. ~10 operator voices — founders/execs publishing publicly. Name, company, platform, 1-line position.
+
+For Card 2 (Channels of Updating), return the full source list organized by channel type A–F, then within each, prioritized by signal density. For each source:
+
+- Name + URL
+- Channel type (A–F)
+- Cadence (daily / weekly / monthly / rolling / conference-timed)
+- Format (email newsletter / RSS / Substack / podcast / GitHub releases / conference site / arXiv category / Twitter list / Reddit sub)
+- Signal-density rating: ★ (low), ★★ (medium), ★★★ (high)
+- One-line of what you actually get from it
+- Verified: does the URL resolve? (confirm by fetching)
+
+Specific sources to verify and include:
+
+Practitioner/founder: Jessie Frazelle blog (zoo.dev/blog), Bradley Rothenberg (nTop), Adam Hibble / @Algomancer, Dmitrii Pasukhin (Open Cascade), Edward Mehr (Machina Labs), Michael Rosam (Quix), Moritz Rietschel (Raven AI), Thomas Rees (ToffeeX), Max Gaedtke (nTop), Wesley Essink (Siemens), Shahroz Khan (Compute Maritime), Nico Haag (PhysicsX).
+
+Newsletters/Substacks: The Built Future, Engineer's Codex, Construction Physics, The Next Byte, Import AI (Jack Clark), Interconnects (Nathan Lambert), Latent Space, Stratechery, Every.to.
+
+Academic feeds: arXiv cs.GR, cs.CV, cs.CE, cs.LG with topic filters; Hugging Face Papers daily; alphaXiv; Kesen Huang SIGGRAPH list (kesen.realtimerendering.com); Awesome-CAD forks (bertjiazheng archived; mlightcad active).
+
+Conferences: CDFAM (Barcelona/DC/Tokyo/Amsterdam/NYC), nTop Summit, SIGGRAPH + Asia, Formnext, RAPID+TCT, ASME IDETC, Develop3D LIVE, ICLR, NeurIPS, CVPR, 3DV.
+
+VC/thesis: a16z American Dynamism, Sequoia, Construct Capital, Contrary, Stratechery, The Information.
+
+Aggregators: cdfam.com, drafterinc.com/toolbox, github.com/mlightcad/awesome-cad, github.com/joylarkin/Awesome-AI-Market-Maps, huggingface.co/papers, alphaxiv.org.
+
+GitHub orgs to watch (releases + issues): zoo.dev, Open Cascade, nTop, Autodesk Research, NVIDIA Omniverse, build123d, CadQuery, OpenOrion.
+
+Forums/discourse (relevant to user's tacit-DFM thesis): Eng-Tips, Practical Machinist, Reddit r/MechanicalEngineering / r/CAD / r/FEA, Zoo Discord if public, Open Cascade dev forum.
+
+Also identify and add any high-signal sources the user's list is missing.
+
+Discipline rules:
+- Every URL must be fetched to verify it resolves. Flag dead ones.
+- When you don't know cadence, say "unknown" — don't guess.
+- If you find a source the user's list is missing, mark it ⭐ NEW.
+
+Output format: Markdown, H2 per card, H3 per section. Tables for sources OK. Aim for ~3000–4500 words total.
+
+Write the final output to a file at: `C:/Users/dougl/My Drive (douglaspmcgowan@gmail.com)/UC Berkeley/Research/Claude Research Folder/ai-in-design-map/result-3-market-channels.md`
+
+Time budget: ~45 minutes. Flag and move on when blocked.

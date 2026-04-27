@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>End-to-end neural text-to-parametric CAD — AI in Engineering Design</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="brand"><span class="accent">AI</span> in Engineering Design</div>
+  <nav><a href="../index.html">Home</a></nav>
+</header>
+
+<div class="container">
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/text-to-cad.html">Text-to-CAD</a> &rsaquo; End-to-end neural text-to-parametric CAD</div>
+  <h1>End-to-end neural text-to-parametric CAD</h1>
+  <p class="lead">Text as the primary conditioning signal, decoded into parametric sequences or direct geometric primitives by one learned model. The "just scale the model" bet for CAD.</p>
+
+  <div class="note"><strong>The useful test.</strong> Can the decoder produce parametric CAD — sketches, extrusions, sweeps, parameters — that actually runs in a kernel, from text alone? Not a mesh that looks right, a command history that edits.</div>
+
+  <div class="synth">
+
+    <h2>What's at stake</h2>
+    <p>This school treats text-to-CAD as a sequence decoding problem. The 2024–2025 run of papers — <a href="https://arxiv.org/abs/2409.17106" target="_blank" rel="noopener">Text2CAD</a>, <a href="https://arxiv.org/abs/2505.04481" target="_blank" rel="noopener">CAD-Llama</a>, <a href="https://huggingface.co/papers/2411.04954" target="_blank" rel="noopener">CAD-MLLM</a>, and NURBGen — all argue that pretrained or adapted generative models can learn CAD syntax and geometry jointly, with the right representation. The flagship representation choice is parametric command sequences (built on DeepCAD-derived annotations); the frontier bet is pushing fidelity up by swapping in richer targets like NURBS JSON or differentiable parametric surfaces.</p>
+
+    <p>Microsoft's <a href="https://huggingface.co/microsoft/FlexCAD" target="_blank" rel="noopener">FlexCAD</a> extends the same logic from the industry side: one model that controllably generates and edits CAD across all construction-hierarchy levels using structured text conditioning. The consolidation argument — one model, many tasks — is a bet against the proliferation of specialized decoders per CAD operation type.</p>
+
+    <p>The counter-position, voiced by the program-first and agentic schools, is that one-shot decoding stays brittle. Without tool-calling loops, constraint solvers, or kernel-in-the-loop repair, these models produce plausible-looking command histories that fail to run, create overlapping surfaces, or ignore manufacturability entirely. The neural school's reply: these are scaling and data problems, not representation problems. More tokens, richer annotations, bigger datasets.</p>
+
+    <h2>Voices</h2>
+    <div class="comp-list">
+
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">MK</div>
+          <div class="comp-title">
+            <h3>Text2CAD (Khan et al., NeurIPS 2024)</h3>
+            <div class="maker">University of Kaiserslautern-Landau / DFKI</div>
+          </div>
+          <div class="comp-tags"><span class="tag accent">paper</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Autoregressive text-to-parametric CAD conditioned on prompts ranging from "a box" to precise engineering descriptions. Key contribution: a prompt-annotation pipeline over Fusion 360 Gallery that generates 65,000 text-CAD pairs, plus a model that decodes construction sequences token-by-token. The bet is that prompt granularity (beginner vs. expert specificity) is trainable.</p>
+          <div class="comp-links">
+            <a href="https://arxiv.org/abs/2409.17106" target="_blank" rel="noopener">arXiv:2409.17106</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">FC</div>
+          <div class="comp-title">
+            <h3>FlexCAD</h3>
+            <div class="maker">Microsoft Research Asia</div>
+          </div>
+          <div class="comp-tags"><span class="tag accent">lab</span></div>
+        </div>
+        <div class="comp-body">
+          <p>A unified model for controllable CAD generation and editing across all construction-hierarchy levels — sketch planes, profiles, operations, solid bodies — via structured text conditioning and hierarchy-aware masked modeling. Argues against specialized-decoder architectures: a single unified model with the right masking generalizes better than a zoo of per-operation specialists.</p>
+          <div class="comp-links">
+            <a href="https://huggingface.co/microsoft/FlexCAD" target="_blank" rel="noopener">HuggingFace</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">ZO</div>
+          <div class="comp-title">
+            <h3>Zoo Text-to-CAD</h3>
+            <div class="maker">Zoo.dev (formerly KittyCAD)</div>
+          </div>
+          <div class="comp-tags"><span class="tag accent">product</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Text-to-CAD pipeline built on KCL, Zoo's open parametric modeling language. The product argument: a text-native geometry language paired with an LLM pipeline produces more reliable editable output than adapting closed CAD formats. API-first, with a developer route into the full Zoo Design Studio stack.</p>
+          <div class="comp-links">
+            <a href="https://zoo.dev/text-to-cad" target="_blank" rel="noopener">zoo.dev/text-to-cad</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">SL</div>
+          <div class="comp-title">
+            <h3>Spectral Labs SGS-1</h3>
+            <div class="maker">Spectral Labs</div>
+          </div>
+          <div class="comp-tags"><span class="tag accent">product</span></div>
+        </div>
+        <div class="comp-body">
+          <p>First commercially released (2025) generative model that produces editable B-Rep STEP files directly — not command sequences. A fork from the neural sequence school: instead of generating a parametric command history, SGS-1 targets the kernel's native output format (B-Rep topology), arguing this is a better AI output target than a token approximation of authoring operations.</p>
+          <div class="comp-links">
+            <a href="https://www.spectrallabs.ai" target="_blank" rel="noopener">spectrallabs.ai</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <h2>Reading list</h2>
+    <ul class="reading-list">
+      <li><a href="https://arxiv.org/abs/2409.17106" target="_blank" rel="noopener">Text2CAD: Generating Sequential CAD Models from Beginner-to-Expert Level Text Prompts</a> <span class="by">— Khan et al., NeurIPS 2024</span><span class="desc">Autoregressive text-to-parametric CAD with a prompt-annotation pipeline over Fusion 360 Gallery.</span></li>
+      <li><a href="https://arxiv.org/abs/2505.04481" target="_blank" rel="noopener">CAD-Llama</a> <span class="by">— arXiv 2025</span><span class="desc">Spatially adapted LLM pretraining for CAD; outperforms task-specific models trained from scratch.</span></li>
+      <li><a href="https://huggingface.co/papers/2411.04954" target="_blank" rel="noopener">CAD-MLLM</a> <span class="by">— arXiv 2024</span><span class="desc">Single multimodal model conditions CAD generation on text, image, point cloud, or any combination.</span></li>
+      <li><a href="https://huggingface.co/microsoft/FlexCAD" target="_blank" rel="noopener">FlexCAD</a> <span class="by">— Microsoft Research</span><span class="desc">Controllable generation and editing across all CAD construction-hierarchy levels via structured text.</span></li>
+      <li><a href="https://huggingface.co/papers/2501.19054" target="_blank" rel="noopener">Text-to-CAD Generation Through Infusing Visual Feedback in LLMs</a> <span class="by">— arXiv 2025</span><span class="desc">Visual feedback during training tightens sequence-generation fidelity.</span></li>
+      <li><a href="https://huggingface.co/papers/2511.06194" target="_blank" rel="noopener">NURBGen: High-Fidelity Text-to-CAD through LLM-Driven NURBS Modeling</a> <span class="by">— arXiv 2025</span><span class="desc">LLM-generated NURBS JSON raises geometric fidelity while preserving editability.</span></li>
+    </ul>
+
+    <h2>Where it goes next</h2>
+    <p>The near-term frontier is output representation. Sequence models produce command histories that often fail at the kernel — overlapping faces, unsatisfied constraints, operations that reference a parent sketch that no longer exists. B-Rep-native models like SGS-1 sidestep this by targeting the kernel's actual output rather than the authoring path, but they sacrifice parametric editability at the operation level. The productive synthesis — still unbuilt — is a model that reasons simultaneously over parametric intent and topological validity, with kernel feedback in the generation loop rather than post-hoc repair.</p>
+    <p>The data constraint is equally binding. Every major neural-CAD model trains on Fusion 360 Gallery, DeepCAD, or ABC: datasets of mechanical parts with no manufacturing history, no rejection-and-revision traces, no domain annotation. These models generalize poorly to real product families. Whoever builds a high-quality cross-domain dataset with edit history, manufacturing labels, and per-revision rationale will have durable training leverage — and none of the current datasets provides it.</p>
+
+  </div>
+
+  <p class="small" style="margin-top: 48px;">Parent topic: <a href="../topics/text-to-cad.html">Text-to-CAD</a></p>
+</div>
+
+<footer class="site">AI in Engineering Design — a living research map.</footer>
+</body>
+</html>

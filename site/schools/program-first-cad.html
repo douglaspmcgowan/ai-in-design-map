@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Program-first / CAD-as-code — AI in Engineering Design</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="brand"><span class="accent">AI</span> in Engineering Design</div>
+  <nav><a href="../index.html">Home</a></nav>
+</header>
+
+<div class="container">
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/text-to-cad.html">Text-to-CAD</a> &rsaquo; Program-first / CAD-as-code</div>
+  <h1>Program-first / CAD-as-code mediation</h1>
+  <p class="lead">The thesis: LLMs are better at generating readable CAD programs than hidden kernel states. Geometry becomes inspectable, diffable, and executable.</p>
+
+  <div class="note"><strong>The useful test.</strong> If a model's output can be read, edited, and re-run by a human, it's a program. If it can only be rendered, it's a mesh. This school bets the engineering path forward runs through programs.</div>
+
+  <div class="synth">
+    <h2>The argument</h2>
+    <p>The core claim is representational: generate <em>code</em> that produces geometry, not geometry tokens directly. Zoo's <a href="https://zoo.dev/docs/kcl" target="_blank" rel="noopener">KCL</a> is the commercial flagship — a text-native CAD language positioned as the source of truth behind editable models. On the open-source side, <a href="https://cadquery.readthedocs.io/en/latest/index.html" target="_blank" rel="noopener">CadQuery</a> and <a href="https://build123d.readthedocs.io/en/stable/index.html" target="_blank" rel="noopener">build123d</a> (both built on Open Cascade) have been the reference Python CAD-as-code stacks for years — and are now the decode targets for LLM-driven systems. <a href="https://www.onshape.com/en/features/custom-features" target="_blank" rel="noopener">Onshape's FeatureScript</a> occupies the same position inside a cloud CAD platform.</p>
+
+    <p>The research line is catching up. <a href="https://arxiv.org/abs/2505.06507" target="_blank" rel="noopener">Text-to-CadQuery</a> argues that generating executable CadQuery code is a scalable alternative to bespoke CAD token spaces — the LLM stays in its strongest modality (code) while the kernel does geometry. <a href="https://github.com/filaPro/cad-recode" target="_blank" rel="noopener">CAD-Recode</a> (ICCV 2025) runs the same idea in reverse: reconstruct CAD from point clouds as runnable Python/CadQuery code, so the result is interpretable and re-editable, not a black-box mesh.</p>
+
+    <p>The counter-position: code mediation underspecifies geometry details (fillet radii, constraint intent) and overloads users with syntax rather than design intent. The multimodal-grounding and agentic-kernel schools argue you need richer inputs and in-loop feedback, not just better code generation.</p>
+
+    <h2>Further reading</h2>
+    <ul class="reading-list">
+      <li><a href="https://zoo.dev/docs/kcl" target="_blank" rel="noopener">KCL (KittyCAD Language)</a> <span class="by">— Zoo</span><span class="desc">Text-native CAD language; commercial flagship of the program-first school.</span></li>
+      <li><a href="https://cadquery.readthedocs.io/en/latest/index.html" target="_blank" rel="noopener">CadQuery</a> <span class="by">— OSS, on Open Cascade</span><span class="desc">The reference Python CAD-as-code library; LLM decode target.</span></li>
+      <li><a href="https://build123d.readthedocs.io/en/stable/index.html" target="_blank" rel="noopener">build123d</a> <span class="by">— OSS, on Open Cascade</span><span class="desc">Python BRep modeling framework pitched as maintainable CAD-as-code.</span></li>
+      <li><a href="https://www.onshape.com/en/features/custom-features" target="_blank" rel="noopener">Onshape FeatureScript</a> <span class="by">— Onshape</span><span class="desc">First-class parametric feature language inside a cloud CAD platform.</span></li>
+      <li><a href="https://arxiv.org/abs/2505.06507" target="_blank" rel="noopener">Text-to-CadQuery</a> <span class="by">— arXiv:2505.06507</span><span class="desc">Executable CadQuery code as a scalable LLM decode target for CAD.</span></li>
+      <li><a href="https://arxiv.org/abs/2412.14042" target="_blank" rel="noopener">CAD-Recode</a> <span class="by">— ICCV 2025 · University of Luxembourg</span><span class="desc">Reverse-engineers CAD from point clouds into runnable CadQuery code.</span></li>
+      <li><a href="https://arxiv.org/abs/2505.04481" target="_blank" rel="noopener">CAD-Llama</a> <span class="by">— arXiv:2505.04481</span><span class="desc">Adapts pretrained LLMs to generate parametric CAD (sits between program-first and neural).</span></li>
+    </ul>
+
+    <h2>Voices</h2>
+    <ul class="reading-list">
+      <li><strong>Greg Sweeney</strong> (Zoo) <span class="desc">LLMs work better when they can act on readable CAD code plus a modern kernel rather than opaque legacy CAD state.</span></li>
+      <li><strong>Danila Rukhovich</strong> (University of Luxembourg / CAD-Recode) <span class="desc">CAD-as-code is valuable because the result is runnable, inspectable, and benchmarkable.</span></li>
+    </ul>
+  </div>
+</div>
+
+<footer class="site">AI in Engineering Design — a living research map.</footer>
+</body>
+</html>

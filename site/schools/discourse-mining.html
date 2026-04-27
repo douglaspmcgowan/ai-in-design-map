@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f172a'/%3E%3Ccircle cx='13' cy='16' r='8' fill='%23f59e0b' opacity='0.75'/%3E%3Ccircle cx='19' cy='16' r='8' fill='%2338bdf8' opacity='0.75'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discourse-mining -- AI in Engineering Design</title>
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<header class="site"><div class="brand"><span class="accent">AI</span> in Engineering Design</div><nav><a href="../index.html">Home</a></nav></header>
+<div class="container">
+  <div class="crumb"><a href="../index.html">Home</a> &rsaquo; <a href="../topics/manufacturing-knowledge.html">Manufacturing-Knowledge AI</a> &rsaquo; Discourse-mining</div>
+  <h1>Discourse-mining</h1>
+  <p class="lead">Tacit manufacturing knowledge lives in practitioner forums, troubleshooting threads, and engineer-to-machinist exchanges -- not in standards documents or training corpora. The research problem is epistemic extraction from discourse, not summarization.</p>
+  <div class="synth">
+    <h2>What's at stake</h2>
+    <p>This school argues that tacit DFM knowledge -- rules like "never put a sharp inside corner in a milled aluminum pocket" -- lives inside practitioner discourse on Engineering Stack Exchange, Practical Machinist, Eng-Tips, and similar forums, but remains inaccessible to AI because nobody has systematically extracted, structured, and verified it. The hard problem is not collection alone. It is identifying embedded heuristics that appear incidentally inside troubleshooting replies, preserving the manufacturing context that made the heuristic sensible, and turning those fragments into attributable knowledge objects that can be queried later.</p>
+    <p>This school pushes back against the corpus/LLM school and the closed-loop manufacturing-intelligence school. Against the corpus/LLM school, the claim is that web-scale absorption is not the same thing as structured, attributable, retrievable knowledge: an AI system that states a DFM rule with no provenance is dangerous when the rule is wrong, incomplete, or process-specific. Against the closed-loop school, the critique is that sensor traces and machine data show what happened, but they rarely capture why a machinist changed a radius, refused a tolerance stack, or warned that a pocket would chatter. The reasoning lives in discourse, not in the spindle telemetry.</p>
+    <p>The evidence base is still small. McGowan and Goucher-Lambert's DETC2026-194799 paper is the most direct statement of the thesis, and adjacent work from the Berkeley Co-Design Lab shows that messy design text can be turned into structured datasets and knowledge graphs. That does not make discourse-mining the dominant manufacturing-AI paradigm. It makes it a sharp gap claim: adjacent schools have richer tooling, but none has solved provenance-preserving extraction of tacit practitioner heuristics from public shop-floor discourse.</p>
+    <h2>Voices</h2>
+    <div class="comp-list">
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">DM</div>
+          <div class="comp-title"><h3>McGowan and Goucher-Lambert -- DETC2026-194799</h3><div class="maker">UC Berkeley Co-Design Lab</div></div>
+          <div class="comp-tags"><span class="tag accent">paper</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Frames practitioner forums as a latent DFM knowledge base and proposes an extraction pipeline that separates discovery, structuring, and machinist-grounded verification. The central move is epistemic: treat forum discourse as a repository of manufacturing reasoning rather than as noisy web text.</p>
+          <div class="comp-links"><a href="https://event.asme.org/IDETC-CIE" target="_blank" rel="noopener">ASME IDETC-CIE 2026</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">GL</div>
+          <div class="comp-title"><h3>Kosa Goucher-Lambert -- Co-Design Lab</h3><div class="maker">UC Berkeley</div></div>
+          <div class="comp-tags"><span class="tag accent">lab</span></div>
+        </div>
+        <div class="comp-body">
+          <p>The lab's broader program on co-design, recall datasets, and knowledge representation gives this school its closest academic neighborhood. Discourse-mining fits that agenda because it turns implicit engineering judgment into data structures that can support retrieval, comparison, and human review.</p>
+          <div class="comp-links"><a href="https://codesign.berkeley.edu/" target="_blank" rel="noopener">Co-Design Lab</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">PM</div>
+          <div class="comp-title"><h3>Practical Machinist -- practitioner community</h3><div class="maker">practicalmachinist.com</div></div>
+          <div class="comp-tags"><span class="tag accent">community</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Decades of archived metalworking threads make Practical Machinist a high-signal corpus of tacit rules about tooling, fixturing, tolerancing, surface finish, chatter, and setup decisions. This school treats those threads as manufacturing field notes, not as casual discussion.</p>
+          <div class="comp-links"><a href="https://www.practicalmachinist.com/" target="_blank" rel="noopener">Practical Machinist</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">ET</div>
+          <div class="comp-title"><h3>Eng-Tips -- engineering practitioner Q&amp;A</h3><div class="maker">eng-tips.com</div></div>
+          <div class="comp-tags"><span class="tag accent">community</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Eng-Tips provides cleaner question-answer structure than most forums and covers far more disciplines than machining alone. The accepted-answer pattern is useful because it exposes weak consensus, strong consensus, and unresolved disagreement instead of flattening everything into one text blob.</p>
+          <div class="comp-links"><a href="https://www.eng-tips.com/" target="_blank" rel="noopener">Eng-Tips</a></div>
+        </div>
+      </div>
+      <div class="comp">
+        <div class="comp-head">
+          <div class="comp-logo">ES</div>
+          <div class="comp-title"><h3>Engineering Stack Exchange</h3><div class="maker">stackexchange.com</div></div>
+          <div class="comp-tags"><span class="tag accent">community</span></div>
+        </div>
+        <div class="comp-body">
+          <p>Engineering Stack Exchange shows the same pattern in a smaller, more legible corpus: narrowly stated engineering problems followed by concise technical replies. For discourse-mining, that makes it a good benchmark corpus even if it is smaller than the legacy practitioner forums.</p>
+          <div class="comp-links"><a href="https://engineering.stackexchange.com/" target="_blank" rel="noopener">Engineering Stack Exchange</a></div>
+        </div>
+      </div>
+    </div>
+    <h2>Reading list</h2>
+    <ul class="reading-list">
+      <li><a href="https://event.asme.org/IDETC-CIE" target="_blank" rel="noopener">ASME IDETC-CIE 2026 conference page</a> <span class="by">-- ASME, 2026</span><span class="desc"> Public venue page for the conference where DETC2026-194799 sits; useful institutional anchor when the paper page itself is not yet public.</span></li>
+      <li><a href="https://arxiv.org/abs/2503.23213" target="_blank" rel="noopener">RECALL-MM: A Multimodal Dataset of Consumer Product Recalls for Risk Analysis using Computational Methods and Large Language Models</a> <span class="by">-- Bolanos et al., 2025</span><span class="desc"> Shows that messy risk text and images can be converted into a structured multimodal engineering dataset.</span></li>
+      <li><a href="https://www.research.autodesk.com/publications/capturing-designers-experiential-knowledge-in-scalable-representation-systems-a-case-study-of-knowledge-graphs-for-product-teardowns/" target="_blank" rel="noopener">Capturing Designers' Experiential Knowledge in Scalable Representation Systems: A Case Study of Knowledge Graphs for Product Teardowns</a> <span class="by">-- Goridkov et al., 2022</span><span class="desc"> Demonstrates a knowledge-graph approach to structuring experiential design knowledge rather than leaving it buried in prose.</span></li>
+      <li><a href="https://codesign.berkeley.edu/" target="_blank" rel="noopener">Co-Design Lab</a> <span class="by">-- UC Berkeley Co-Design Lab, ongoing</span><span class="desc"> Lab context for knowledge extraction, co-design, and human-centered AI in engineering.</span></li>
+      <li><a href="https://www.practicalmachinist.com/" target="_blank" rel="noopener">Practical Machinist</a> <span class="by">-- community, ongoing</span><span class="desc"> High-fidelity machinist discourse with long-lived threads on manufacturability edge cases.</span></li>
+      <li><a href="https://www.eng-tips.com/" target="_blank" rel="noopener">Eng-Tips Engineering Forums</a> <span class="by">-- community, ongoing</span><span class="desc"> Multi-discipline practitioner Q&amp;A that exposes consensus, disagreement, and workarounds in engineering practice.</span></li>
+      <li><a href="https://engineering.stackexchange.com/" target="_blank" rel="noopener">Engineering Stack Exchange</a> <span class="by">-- community, ongoing</span><span class="desc"> Cleaner, smaller engineering Q&amp;A corpus that is useful for extraction benchmarks and comparative experiments.</span></li>
+    </ul>
+    <h2>Where it goes next</h2>
+    <p>The first frontier is provenance-aware labeling. High-reputation users dominate many forums, so extracted rules can encode the bias of a narrow practitioner elite unless the dataset keeps speaker role, process context, peer response, and downstream validation attached to each heuristic. A useful benchmark cannot just ask whether the model found a rule; it has to ask who said it, in what situation, and whether another practitioner would sign off on it.</p>
+    <p>The second frontier is product integration. If discourse-extracted heuristics can be normalized into retrieval-ready rule objects, they become a plausible grounding layer for AI CAD, quoting, and CAM assistants. The cold-start limit is real: a brand-new process has no forum history to mine. For mature processes with decades of archived discussion, discourse-mining is the clearest path to an AI system that can point to a reasoned DFM rule instead of improvising one.</p>
+  </div>
+  <p class="small" style="margin-top: 48px;">Parent topic: <a href="../topics/manufacturing-knowledge.html">Manufacturing-Knowledge AI</a></p>
+</div>
+<footer class="site">AI in Engineering Design -- a living research map.</footer>
+</body>
+</html>

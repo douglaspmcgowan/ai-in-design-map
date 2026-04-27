@@ -1,0 +1,12 @@
+# Raw research artifacts (large unprocessed outputs)
+.raw-result-*.md
+.all-urls.txt
+.sample-urls.txt
+
+# Backup files
+*.bak-pre-codex
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
